@@ -20,14 +20,12 @@
 * 16:13: Meeting start
 * 16:15: Evaluation start
 * 16:28: Evaluation end
-
 * Points discussed:
 >- Assign a team leader
 >- Organize Issue
 >- Fix Core features
 >- Add labels
 >- All team member should participate in the GitHub, and meetings.
-
 * 16:30 Meeting end
 
 # October 3rd, 2021
