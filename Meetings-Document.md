@@ -13,9 +13,9 @@
 * 9:30 discussed progress on the project
 * 9:35 assigned pull requests & reviews
 * 9:40 discussion about sprint #2
-* 9:50 end of meeting
+* 9:50 end of the meeting
 
-# September 30th, 2021 (Sprit 1 meeting)
+# September 30th, 2021 (Sprint 1 meeting)
 
 * 4:13: Meeting start
 * 4:15: Evaluation start
@@ -26,8 +26,8 @@
 >- Assign a team leader
 >- Organize Issue
 >- Fix Core features
->- Add lables
->- All team member should participate in the GitHub, and meetings.
+>- Add labels
+>- All team members should participate in the GitHub, and meetings.
 
 
 * 4:30 Meeting end
