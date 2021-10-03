@@ -22,12 +22,12 @@
 * 4:28: Evaluation end
 
 
-* Points discussed:
->- Assign a team leader
->- Organize Issue
->- Fix Core features
->- Add labels
->- All team members should participate in the GitHub, and meetings.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * Points discussed:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; >- Assign a team leader
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; >- Organize Issue
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; >- Fix Core features
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; >- Add labels
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; >- All team member should participate in the GitHub, and meetings.
 
 
 * 4:30 Meeting end
