@@ -40,3 +40,35 @@
 
 * 13:38 final questions (mostly about task distribution)
 * 13:41 Meeting end 
+
+# October 11th, 2021
+
+* 13:02 Meeting start
+* 13:05 Discussing Task breakdown
+* 13:40: End of task breakdown
+* 13:45: end of meeting
+
+# October 17th, 2021
+
+* 14:03 meeting start
+* 14:04 discussing tasks to be completed for Wednesday
+* 14:10 discussing user id
+* 14:15 discussing php/sql for login
+* 14:20 discussing helping Rango
+* 14:28 discussing other assigned tasks
+
+# October 24th, 2021
+
+* 14:02 Meeting start
+* 14:02 Discussing Task breakdown
+* 14:25 End of task breakdown
+* 14:25 end of meeting
+
+# October 31th, 2021
+
+* 14:00 Meeting start
+* 14:01 Core feature 2 task distribution
+* 14:05 Data base issues
+* 14:20 Question about CSS
+* 14:20 meeting end
+
