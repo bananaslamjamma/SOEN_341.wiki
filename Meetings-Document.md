@@ -64,7 +64,7 @@
 * 14:25 End of task breakdown
 * 14:25 end of meeting
 
-# October 31th, 2021
+# October 31st, 2021
 
 * 14:00 Meeting start
 * 14:01 Core feature 2 task distribution
